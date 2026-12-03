@@ -30,6 +30,7 @@ Chạy `python test_env.py` với **24 seed chuẩn** (24/24 PASS) và **10 ca t
 - **Độ khó chưa đủ để tạo nhiều cặp DPO/RL:** `gemini-3.1-flash-lite` đạt `97.44%` PASS vì prompt vẫn cung cấp khá rõ công thức doanh thu net và gợi ý (`use DENSE_RANK`). Bộ dữ liệu hiện tại phù hợp cho **SFT** (38 mẫu đúng) hơn là DPO/RL (chỉ có 1 task có cả PASS và FAIL).
 - **Model yếu hơn bị lỗi hạ tầng:** Đã thử chạy `gemma-4-26b-a4b-it` (2 seed đầu cho `3/3 PASS` và `0/3 PASS` — tín hiệu phân hóa tốt hơn), nhưng API liên tục trả `503 UNAVAILABLE` do quá tải nên không hoàn thành được đủ 39 lượt trong buổi.
 - **Chưa kiểm tra tên cột (alias):** Verifier chỉ so sánh giá trị và thứ tự cột, chưa bắt buộc khớp tên cột đầu ra nếu bài không yêu cầu.
+- **AI coding assistant:** Có sử dụng AI coding assistant (Antigravity) để hỗ trợ thiết kế code, kiểm thử verifier và tổng hợp tài liệu.
 
 ## Cách chạy lại
 ```powershell
