@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.7,
+  "num_tasks": 13,
+  "rollouts_per_task": 3,
+  "total_runs": 39,
+  "total_pass": 38,
+  "total_fail": 1,
+  "pass_rate": 0.9744,
+  "tasks_all_pass": 12,
+  "tasks_all_fail": 0,
+  "tasks_mixed_pass_fail": 1,
+  "fail_reasons": {
+    "row_count_mismatch:got_6_expected_5": 1
+  }
+}
